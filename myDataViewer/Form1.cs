@@ -367,7 +367,7 @@ namespace myDataViewer
         private void checkedListYears_ItemCheck(object sender, ItemCheckEventArgs e)
         {
             // Delay execution until after the check state updates
-            this.BeginInvoke((MethodInvoker)delegate
+           BeginInvoke((MethodInvoker)delegate
            {
                for (int i = 0; i < checkedListYears.Items.Count; i++)
                {
@@ -383,7 +383,7 @@ namespace myDataViewer
 
         private void checkedListMonths_ItemCheck(object sender, ItemCheckEventArgs e)
         {
-            this.BeginInvoke((MethodInvoker)delegate
+           BeginInvoke((MethodInvoker)delegate
            {
                for (int i = 0; i < checkedListMonths.Items.Count; i++)
                {
